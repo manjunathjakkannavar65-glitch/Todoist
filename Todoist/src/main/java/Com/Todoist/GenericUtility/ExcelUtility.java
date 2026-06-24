@@ -6,7 +6,7 @@ public class ExcelUtility {
 		/**
 		* This method is used to read & write data from excel file
 
-		* @author MANJUNATH d jakkannavar
+		* @author MANJUNATH
 		* @param sheetName
 		* @param rowNo
 		* @param cellNo
